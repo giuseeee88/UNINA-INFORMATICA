@@ -1,0 +1,116 @@
+{
+  "status": "down",
+  "label": "Down",
+  "summary": "Il sito del Corso di Laurea DIETI non è al momento raggiungibile (Timeout dopo 10s).",
+  "checkedAt": "2026-12-05T18:57:55Z",
+  "url": "https://informatica.dieti.unina.it/index.php/it/",
+  "httpStatus": 0,
+  "latencyMs": 10289,
+  "uptimePct": 64.3,
+  "services": [
+    {
+      "id": "portal",
+      "name": "Sito CdL Informatica DIETI",
+      "url": "https://informatica.dieti.unina.it/index.php/it/",
+      "status": "down",
+      "httpStatus": 0,
+      "latencyMs": 10289,
+      "detail": "Timeout dopo 10s"
+    },
+    {
+      "id": "calendar",
+      "name": "Pagina Calendario Esami",
+      "url": "https://informatica.dieti.unina.it/index.php/it/servizi-per-gli-studenti/calendario-esami/calendario-esami-laurea-triennale",
+      "status": "down",
+      "httpStatus": 0,
+      "latencyMs": 10277,
+      "detail": "Timeout dopo 10s"
+    }
+  ],
+  "history": [
+    {
+      "t": "2026-11-30T13:39:42Z",
+      "s": "online",
+      "ms": 1158,
+      "c": 200
+    },
+    {
+      "t": "2026-12-01T04:13:51Z",
+      "s": "online",
+      "ms": 986,
+      "c": 200
+    },
+    {
+      "t": "2026-12-01T22:37:52Z",
+      "s": "online",
+      "ms": 1287,
+      "c": 200
+    },
+    {
+      "t": "2026-12-02T00:41:11Z",
+      "s": "online",
+      "ms": 1247,
+      "c": 200
+    },
+    {
+      "t": "2026-12-02T17:51:41Z",
+      "s": "online",
+      "ms": 1544,
+      "c": 200
+    },
+    {
+      "t": "2026-12-03T05:53:24Z",
+      "s": "online",
+      "ms": 816,
+      "c": 200
+    },
+    {
+      "t": "2026-12-03T19:31:03Z",
+      "s": "online",
+      "ms": 1480,
+      "c": 200
+    },
+    {
+      "t": "2026-12-04T06:33:50Z",
+      "s": "online",
+      "ms": 1064,
+      "c": 200
+    },
+    {
+      "t": "2026-12-04T09:59:30Z",
+      "s": "online",
+      "ms": 1465,
+      "c": 200
+    },
+    {
+      "t": "2026-12-04T19:01:50Z",
+      "s": "down",
+      "ms": 10116,
+      "c": 0
+    },
+    {
+      "t": "2026-12-05T01:47:08Z",
+      "s": "down",
+      "ms": 10328,
+      "c": 0
+    },
+    {
+      "t": "2026-12-05T10:39:09Z",
+      "s": "down",
+      "ms": 10346,
+      "c": 0
+    },
+    {
+      "t": "2026-12-05T14:53:45Z",
+      "s": "down",
+      "ms": 10277,
+      "c": 0
+    },
+    {
+      "t": "2026-12-05T18:57:55Z",
+      "s": "down",
+      "ms": 10289,
+      "c": 0
+    }
+  ]
+}
